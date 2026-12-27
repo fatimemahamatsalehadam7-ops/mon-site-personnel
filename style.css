@@ -1,0 +1,357 @@
+/* STYLE GÉNÉRAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f6fa;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* EN-TÊTE */
+header {
+    background: linear-gradient(135deg, #102b4e, #1c5685);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+/* MENU */
+nav {
+    margin-top: 22px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 9px 16px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: white;
+    color: #123b68;
+}
+
+/* PAGE D'ACCUEIL */
+.accueil {
+    text-align: center;
+    padding: 80px 20px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.accueil h2 {
+    color: #123b68;
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.accueil h3 {
+    color: #1c5685;
+    margin-bottom: 15px;
+}
+
+.accueil p {
+    margin: 15px;
+    line-height: 1.8;
+}
+
+/* BOUTON */
+.bouton {
+    display: inline-block;
+    background: #123b68;
+    color: white;
+    padding: 13px 27px;
+    text-decoration: none;
+    border-radius: 7px;
+    margin-top: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.bouton:hover {
+    background: #1c5685;
+    transform: translateY(-2px);
+}
+
+/* PHOTO DE PROFIL */
+.photo-profil {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    margin: 20px;
+}
+
+/* PARCOURS SCOLAIRE */
+.parcours {
+    text-align: left;
+    max-width: 700px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+.parcours p {
+    background: white;
+    padding: 14px 18px;
+    margin: 10px 0;
+    border-left: 5px solid #1c5685;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* FORMATIONS ET ATTESTATIONS */
+.formations {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+.formation {
+    background: white;
+    padding: 22px;
+    margin-bottom: 18px;
+    border-left: 5px solid #1c5685;
+    border-radius: 8px;
+    text-align: left;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+}
+
+.formation h3 {
+    color: #123b68;
+    margin-bottom: 8px;
+}
+
+/* PIED DE PAGE */
+footer {
+    background: #102b4e;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+/* AFFICHAGE SUR TÉLÉPHONE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        margin: 3px;
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    .accueil {
+        padding: 50px 15px;
+    }
+
+    .accueil h2 {
+        font-size: 24px;
+    }
+
+    .photo-profil {
+        width: 145px;
+        height: 145px;
+    }
+
+    .formation {
+        padding: 16px;
+    }
+}
+/* PAGE A PROPOS */
+
+.apropos {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 25px;
+}
+
+.apropos h2 {
+    text-align: center;
+    color: #123b68;
+    margin-bottom: 30px;
+}
+
+.apropos section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.apropos h3 {
+    color: #123b68;
+    margin-bottom: 15px;
+}
+
+.apropos p {
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.apropos ul {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+.presentation {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.presentation img {
+    width: 200px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+    .presentation {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .presentation img {
+        width: 170px;
+        height: 190px;
+    }
+}
+/* PAGE CONTACT */
+
+.contact {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 25px;
+    text-align: center;
+}
+
+.contact h2 {
+    color: #123b68;
+    margin-bottom: 20px;
+}
+
+.contact .intro {
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.contact-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.contact-card h3 {
+    color: #123b68;
+    margin-bottom: 25px;
+}
+
+.contact-card p {
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.contact-card a {
+    color: #123b68;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-card a:hover {
+    color: #168b50;
+    text-decoration: underline;
+}
+/* EN-TETE DU CV */
+
+.cv-entete {
+    display: grid;
+    grid-template-columns: 1fr 130px 1fr;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 15px;
+    background: white;
+    border-bottom: 3px solid #123b68;
+    text-align: center;
+}
+
+.entete-gauche,
+.entete-droite {
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.entete-gauche h3,
+.entete-droite h3 {
+    color: #123b68;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.entete-logo img {
+    width: 115px;
+    height: 115px;
+    object-fit: contain;
+}
+
+.cv-entete hr {
+    border: 0;
+    border-top: 1px solid #aaa;
+    margin: 8px 0;
+}
+
+.entete-droite {
+    direction: rtl;
+}
+
+.entete-droite p:last-child {
+    direction: ltr;
+}
+
+.titre-cv {
+    text-align: center;
+    color: #123b68;
+    font-size: 26px;
+    margin: 30px 0;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 600px) {
+    .cv-entete {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .entete-logo {
+        grid-column: 1 / -1;
+        grid-row: 1;
+    }
+}
